@@ -1,1 +1,1 @@
-To access most of the site, you must be logged in via your ID card.  Most info is stored on the site.
+Info is stored on the site.
